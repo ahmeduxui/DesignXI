@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.svg" alt="DesignXI — the full UX/UI design process, from discovery to launch, in 27 phases" width="100%">
+  <img src="assets/cover.png" alt="DesignXI — the full UX/UI design process, from discovery to launch, in 27 phases" width="100%">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ You describe a product. DesignXI walks you through **27 ordered phases**, from u
 ## How it works
 
 <p align="center">
-  <img src="assets/stages-v2.svg" alt="The 8 stages: Understand, Requirements, Structure, Visual direction, UI, Validation, Post-design docs, Delivery and launch" width="100%">
+  <img src="assets/stages.png" alt="The 8 stages: Understand, Requirements, Structure, Visual direction, UI, Validation, Post-design docs, Delivery and launch" width="100%">
 </p>
 
 | Stage | Phases | What you get |
