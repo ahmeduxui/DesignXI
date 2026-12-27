@@ -101,7 +101,13 @@ What each stage produced, in order. The screens come last, after the problem, th
 2. In Claude, open **Settings → Capabilities** and make sure code execution and file creation is on.
 3. In the Skills section, click **Upload skill**, choose the ZIP and turn the skill on.
 
-**Claude Code**
+**Claude Code, Cursor, Codex and other agents** (one command, via [skills.sh](https://skills.sh))
+
+```bash
+npx skills add ahmeduxui/DesignXI
+```
+
+Or copy it by hand:
 
 ```bash
 git clone https://github.com/ahmeduxui/DesignXI.git
